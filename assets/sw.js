@@ -10,7 +10,7 @@
    bajo su propia ruta. Para que cubra toda la app al publicar el juego
    en un alojamiento propio, este mismo archivo debe servirse desde la
    raíz del sitio (como /sw.js) y registrarse desde ahí. */
-var CACHE = "observatorio-futuro-v20";
+var CACHE = "observatorio-futuro-v21";
 var CORE = [
   "../index.html",
   "../",
