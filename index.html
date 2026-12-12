@@ -334,7 +334,10 @@ body.title-on .topbar{display:none!important}
 body.title-on .title-screen{display:flex;position:fixed;inset:0;width:100%;height:100dvh;max-height:100dvh;z-index:500;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 18px;padding-bottom:max(env(safe-area-inset-bottom,0px),24px);background:linear-gradient(180deg,#171038 0%,#3a2a6e 52%,#93592a 135%);color:#fff;overflow:hidden auto}
 .title-screen .illus-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
 .title-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(20,12,46,.34),rgba(20,12,46,.02) 40%,rgba(20,12,46,.55));pointer-events:none}
-.title-main{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:12px;max-width:660px}
+.title-main{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:12px;max-width:660px;width:100%;margin-inline:auto}
+.title-main .btn{width:min(80vw,330px)}
+.title-mentor-row{margin:10px 0 0;display:flex;justify-content:center;width:100%}
+.title-langs{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;width:100%}
 .title-icon{width:clamp(148px,30vw,208px);height:clamp(148px,30vw,208px);object-fit:cover;border-radius:50%;border:4px solid rgba(255,255,255,.92);box-shadow:0 18px 44px rgba(10,4,30,.55),0 0 0 4px #f59e0b,0 0 42px rgba(245,158,11,.45);background:#fff;flex:none}
 .title-logo{font-family:"Baloo 2","Nunito",sans-serif;font-weight:800;font-size:clamp(2.5rem,9.5vw,4.8rem);line-height:.96;margin:0;color:#ffd34d;text-shadow:0 2px 0 #b45309,0 5px 0 rgba(122,62,8,.45),0 16px 34px rgba(10,4,30,.65);letter-spacing:.01em}
 /* El logotipo no va en una tarjeta ni pegado encima: se funde con el
@@ -352,13 +355,13 @@ body.title-on .title-screen{display:flex;position:fixed;inset:0;width:100%;heigh
 .title-play:hover{filter:brightness(1.06)}
 .title-continue{font-size:clamp(1.02rem,3.6vw,1.2rem);padding:.5em 1.5em;border-radius:999px;background:rgba(13,148,136,.94);color:#fff;border:2.5px solid rgba(255,255,255,.55);box-shadow:0 8px 20px rgba(10,4,30,.45);cursor:pointer}
 .title-continue:hover{filter:brightness(1.08)}
-.title-alias{margin:2px 0 0;font-size:.92rem;font-weight:700;color:#fff;text-shadow:0 2px 8px rgba(10,4,30,.9)}
+.title-alias{margin:2px 0 0;font-size:.92rem;font-weight:700;color:#fff;text-shadow:0 2px 8px rgba(10,4,30,.9);text-align:center;max-width:540px;margin-inline:auto;text-wrap:balance}
 .title-corner{position:absolute;top:max(env(safe-area-inset-top,0px),14px);z-index:3}
 .title-corner-l{left:14px}
 .title-corner-r{right:14px}
 .title-mini{background:rgba(16,10,38,.55);color:#fff;border:1.5px solid rgba(255,255,255,.5);border-radius:999px;padding:.42em .95em;font-family:"Baloo 2","Nunito",sans-serif;font-weight:700;font-size:.95rem;cursor:pointer}
 .title-mini:hover{background:rgba(16,10,38,.8)}
-.title-more{position:static;transform:none;margin-top:auto;flex:none;z-index:3;background:none;border:none;color:rgba(255,255,255,.94);font-family:"Nunito",sans-serif;font-weight:700;font-size:.9rem;text-decoration:underline;text-underline-offset:3px;cursor:pointer;text-shadow:0 2px 8px rgba(10,4,30,.9);padding:6px 10px;white-space:nowrap}
+.title-more{position:static;transform:none;margin-top:auto;flex:none;z-index:3;background:none;border:none;color:rgba(255,255,255,.94);font-family:"Nunito",sans-serif;font-weight:700;font-size:.9rem;text-decoration:underline;text-underline-offset:3px;cursor:pointer;text-shadow:0 2px 8px rgba(10,4,30,.9);padding:6px 10px;white-space:nowrap;text-align:center;margin-inline:auto;max-width:94vw}
 @media(max-width:560px){.title-more{white-space:normal;text-align:center}}
 @media(max-height:640px){.title-icon{width:118px;height:118px}.title-logo{font-size:2.2rem}.title-main{gap:8px}.title-logotype{width:min(62vw,290px)}}
 @media(max-height:820px){.title-logotype{width:min(64vw,330px)}.title-main{gap:8px}}
@@ -1001,8 +1004,8 @@ body.quiet #world-box::after{display:none!important}
 <button class="btn title-narr btn-story-open" type="button">📖 La historia</button>
 </div>
 <p class="title-alias" id="title-alias"></p>
-<p style="margin:10px 0 0;display:flex;justify-content:center"><button class="btn title-narr" id="btn-mentor-open-title" type="button">🧭 El rincón de la Mentora</button></p>
-<p style="margin:4px 0 0;display:flex;gap:8px;justify-content:center"><button class="title-mini" id="lang-es-t" type="button" aria-pressed="true">🇪🇸 ES</button><button class="title-mini" id="lang-en-t" type="button" aria-pressed="false">🇬🇧 EN</button><button class="title-mini" id="lang-ca-t" type="button" aria-pressed="false">CA</button><button class="title-mini" id="lang-pt-t" type="button" aria-pressed="false">PT</button><button class="title-mini" id="lang-fr-t" type="button" aria-pressed="false">FR</button></p>
+<p class="title-mentor-row"><button class="btn title-narr" id="btn-mentor-open-title" type="button">🧭 El rincón de la Mentora</button></p>
+<p class="title-langs"><button class="title-mini" id="lang-es-t" type="button" aria-pressed="true">🇪🇸 ES</button><button class="title-mini" id="lang-en-t" type="button" aria-pressed="false">🇬🇧 EN</button><button class="title-mini" id="lang-ca-t" type="button" aria-pressed="false">CA</button><button class="title-mini" id="lang-pt-t" type="button" aria-pressed="false">PT</button><button class="title-mini" id="lang-fr-t" type="button" aria-pressed="false">FR</button></p>
 </div>
 <button class="title-more" id="btn-title-more" type="button">ℹ️ Cómo se juega · Instalar la app · Tu archivo de resultados</button>
 </div>
