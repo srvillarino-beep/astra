@@ -250,6 +250,9 @@
       .datos-peli { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 10px; }
       .datos-peli li { display: flex; gap: 10px; align-items: baseline; font-size: .97rem; }
       .datos-peli li strong { color: #f0cd7d; min-width: 118px; flex: none; font-size: .82rem; letter-spacing: .08em; }
+      .peli-avance { margin-top: 22px; }
+      .peli-avance h3 { font-size: 1.5rem; margin: 0 0 12px; }
+      .peli-avance video { width: 100%; border-radius: 18px; display: block; background: #0d0b1e; box-shadow: var(--shadow); }
 
       .recurso-lista { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
       .recurso { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 20px; }
@@ -1168,6 +1171,10 @@
             </ul>
           </div>
           <img src="assets/episodio-telescopio.webp" alt="Interior del Observatorio de noche: un gran telescopio de latón apunta a las estrellas a través de la cúpula abierta" />
+        </div>
+        <div class="peli-avance">
+          <h3 data-i18n="peliAvance">Primer avance de la película</h3>
+          <video controls preload="none" poster="assets/episodio-telescopio.webp" src="assets/pelicula-apertura.mp4"></video>
         </div>
         <div class="rejilla" style="margin-top:20px;">
           <article class="ficha">
@@ -2270,6 +2277,7 @@
             mP3: "Su voz es una sola en todo el universo: una narradora mayor y dulce, grabada, que cuenta la historia, da la bienvenida en cada sala y cierra el viaje en la Cúpula — nunca la voz sintética del dispositivo. Su rincón está dentro del juego, con la respiración guiada y el pedir ayuda, y desde esta Fase 3 también se la puede escuchar aquí:",
             habPelicula: "HABITACIÓN 3 · LA SALA DE PROYECCIÓN", peliculaTitulo: "La película de Mundo Astra",
             peliculaIntro: "La serie quedó sustituida por una sola película de 30 minutos, con el formato y la calidad de la serie. La película está en producción: aún no hay enlace de visionado. Cuando se publique vivirá fuera de la web — en YouTube — y se verá incrustada desde esta sala, sin ocupar espacio en mundoastra.es.",
+            peliAvance: "Primer avance de la película",
             peliH3: "Lo que el juego deja entrever, contado entero",
             peliP: "La película cuenta la historia del Observatorio antes de cerrarse: la última noche, la tormenta que parte el Mapa del Futuro en ocho piezas y la llegada del explorador al amanecer. Lo que en la película se ve, en el juego se juega.",
             peliD1: "DURACIÓN", peliD1v: "30 minutos, en una sola pieza", peliD2: "FORMATO", peliD2v: "720p, el formato fijado para la serie",
@@ -2324,7 +2332,8 @@
           "es-419": {
             comoSeJuega: "Cómo jugar",
             juegoIntro: "El juego completo, dentro de esta misma zona: presiona «Jugar», escucha la historia, crea tu explorador y recorre las ocho salas hasta completar el Mapa del Futuro, sin salir de mundoastra.es. No hay puntos ni respuestas correctas, y nada se guarda: la partida vive solo mientras juegas.",
-            fs5p: "Repaso completo de calidad, hecho: enlaces, idiomas, paletas y lectura en el celular y en la computadora verificados. La web queda dada por buena, con las cinco fases apiladas."
+            fs5p: "Repaso completo de calidad, hecho: enlaces, idiomas, paletas y lectura en el celular y en la computadora verificados. La web queda dada por buena, con las cinco fases apiladas.",
+            peliAvance: "Primer avance de la película"
           },
           "ca": {
             navUniverso: "L'univers", navSalas: "Les sales", navJuego: "El joc", navMentora: "La Mentora", navPelicula: "La pel·lícula", navRecursos: "Recursos", navAutor: "L'autor", idioma: "Idioma",
@@ -2393,6 +2402,7 @@
             mP3: "La seva veu és una sola en tot l'univers: una narradora gran i dolça, gravada, que explica la història, dona la benvinguda a cada sala i tanca el viatge a la Cúpula — mai la veu sintètica del dispositiu. El seu racó és dins del joc, amb la respiració guiada i el demanar ajuda, i des d'aquesta Fase 3 també se la pot escoltar aquí:",
             habPelicula: "HABITACIÓ 3 · LA SALA DE PROJECCIÓ", peliculaTitulo: "La pel·lícula de Món Astra",
             peliculaIntro: "La sèrie va quedar substituïda per una sola pel·lícula de 30 minuts, amb el format i la qualitat de la sèrie. La pel·lícula està en producció: encara no hi ha enllaç de visionat. Quan es publiqui viurà fora de la web — a YouTube — i es veurà incrustada des d'aquesta sala, sense ocupar espai a mundoastra.es.",
+            peliAvance: "Primer avançament de la pel·lícula",
             peliH3: "El que el joc deixa entreveure, explicat sencer",
             peliP: "La pel·lícula explica la història de l'Observatori abans de tancar-se: l'última nit, la tempesta que parteix el Mapa del Futur en vuit peces i l'arribada de l'explorador a l'albada. El que a la pel·lícula es veu, al joc es juga.",
             peliD1: "DURADA", peliD1v: "30 minuts, en una sola peça", peliD2: "FORMAT", peliD2v: "720p, el format fixat per a la sèrie",
@@ -2511,6 +2521,7 @@
             mP3: "Her voice is one across the whole universe: an older, sweet narrator, recorded, who tells the story, welcomes you in each room and closes the journey in the Dome — never the device's synthetic voice. Her corner is inside the game, with guided breathing and asking for help, and since this Phase 3 she can also be heard here:",
             habPelicula: "ROOM 3 · THE SCREENING ROOM", peliculaTitulo: "The Mundo Astra film",
             peliculaIntro: "The series was replaced by a single 30-minute film, with the series' format and quality. The film is in production: there is no viewing link yet. When it is published it will live outside the website — on YouTube — and will be watched embedded from this room, taking up no space on mundoastra.es.",
+            peliAvance: "First preview of the film",
             peliH3: "What the game only hints at, told in full",
             peliP: "The film tells the story of the Observatory before it closed: the last night, the storm that breaks the Map of the Future into eight pieces and the explorer's arrival at dawn. What is seen in the film is played in the game.",
             peliD1: "LENGTH", peliD1v: "30 minutes, in a single piece", peliD2: "FORMAT", peliD2v: "720p, the format set for the series",
@@ -2629,6 +2640,7 @@
             mP3: "A sua voz é uma só em todo o universo: uma narradora mais velha e doce, gravada, que conta a história, dá as boas-vindas em cada sala e fecha a viagem na Cúpula — nunca a voz sintética do dispositivo. O seu canto está dentro do jogo, com a respiração guiada e o pedir ajuda, e desde esta Fase 3 também se pode ouvi-la aqui:",
             habPelicula: "DIVISÃO 3 · A SALA DE PROJEÇÃO", peliculaTitulo: "O filme do Mundo Astra",
             peliculaIntro: "A série ficou substituída por um único filme de 30 minutos, com o formato e a qualidade da série. O filme está em produção: ainda não há ligação de visionamento. Quando for publicado viverá fora da web — no YouTube — e ver-se-á incorporado a partir desta sala, sem ocupar espaço em mundoastra.es.",
+            peliAvance: "Primeira prévia do filme",
             peliH3: "O que o jogo deixa entrever, contado por inteiro",
             peliP: "O filme conta a história do Observatório antes de se fechar: a última noite, a tempestade que parte o Mapa do Futuro em oito peças e a chegada do explorador ao amanhecer. O que no filme se vê, no jogo joga-se.",
             peliD1: "DURAÇÃO", peliD1v: "30 minutos, numa só peça", peliD2: "FORMATO", peliD2v: "720p, o formato fixado para a série",
@@ -2747,6 +2759,7 @@
             mP3: "Sa voix est unique dans tout l'univers : une narratrice âgée et douce, enregistrée, qui raconte l'histoire, accueille dans chaque salle et clôt le voyage dans la Coupole — jamais la voix synthétique de l'appareil. Son coin est dans le jeu, avec la respiration guidée et la demande d'aide, et depuis cette Phase 3 on peut aussi l'écouter ici :",
             habPelicula: "PIÈCE 3 · LA SALLE DE PROJECTION", peliculaTitulo: "Le film de Monde Astra",
             peliculaIntro: "La série a été remplacée par un seul film de 30 minutes, avec le format et la qualité de la série. Le film est en production : il n'y a pas encore de lien de visionnage. Quand il sera publié, il vivra hors du site — sur YouTube — et se regardera intégré depuis cette salle, sans occuper d'espace sur mundoastra.es.",
+            peliAvance: "Premier aperçu du film",
             peliH3: "Ce que le jeu ne fait qu'entrevoir, raconté en entier",
             peliP: "Le film raconte l'histoire de l'Observatoire avant sa fermeture : la dernière nuit, la tempête qui brise la Carte de l'Avenir en huit morceaux et l'arrivée de l'explorateur à l'aube. Ce qui se voit dans le film se joue dans le jeu.",
             peliD1: "DURÉE", peliD1v: "30 minutes, en un seul morceau", peliD2: "FORMAT", peliD2v: "720p, le format fixé pour la série",
