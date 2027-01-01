@@ -1,0 +1,23 @@
+{
+ "name": "Mundo Astra",
+ "short_name": "Astra",
+ "lang": "es",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#f6eedd",
+ "theme_color": "#f6eedd",
+ "description": "Mundo Astra: un universo transmedia para niños y preadolescentes de 9 a 13 años. Ocho salas, ocho piezas de un mapa roto y una guía que camina contigo. Sin registro y sin nombre real.",
+ "icons": [
+  {
+   "src": "/assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
