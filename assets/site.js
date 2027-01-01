@@ -10,7 +10,7 @@
      PARA ACTIVARLA: Jose debe crear la cuenta gratuita en goatcounter.com
      y pegar aquí el código de su sitio (el subdominio elegido, p. ej. "mundoastra").
      Mientras ASTRA_ANALYTICS_CODE esté vacío, no se carga nada ni se envía ningún dato. */
-  var ASTRA_ANALYTICS_CODE = ""; // <-- pegar aquí el código de GoatCounter para activar
+  var ASTRA_ANALYTICS_CODE = "srvillarino"; // cuenta de GoatCounter creada el 1 ene 2027
   if (ASTRA_ANALYTICS_CODE) {
     var gc = document.createElement("script");
     gc.async = true;
